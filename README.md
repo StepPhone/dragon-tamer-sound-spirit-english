@@ -16,6 +16,10 @@ An unofficial English translation patch for **Dragon Tamer: Sound Spirit (Japan)
 
 No Python or translation tools are needed to play. Use the release ZIP above rather than GitHub's automatic source-code downloads. Apply updates to the original Japanese ROM, not an already patched copy. Old emulator save states can retain previous code and text; restart the ROM after updating. Back up your save and preserve its matching base filename.
 
+## English screenshots
+
+<a href="screenshots/main-menu.png"><img src="screenshots/main-menu.png" alt="Main menu" width="31%"></a> <a href="screenshots/a-message-arrives.png"><img src="screenshots/a-message-arrives.png" alt="A message arrives" width="31%"></a> <a href="screenshots/opening-dialogue.png"><img src="screenshots/opening-dialogue.png" alt="Opening dialogue" width="31%"></a>
+
 ## Included in this beta
 
 - English story, menus, help, item descriptions, battle callouts, dragon names, and Dragon Force names.
